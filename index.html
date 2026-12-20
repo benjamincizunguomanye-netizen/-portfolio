@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benjamin Cizungu Omanye Walter – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#accueil" aria-label="Benjamin Cizungu Omanye Walter - Accueil">
+      <span class="logo-mark" aria-hidden="true">BC</span>
+      <span class="logo-name">Benjamin Cizungu Omanye Walter</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Changer de thème">Mode sombre</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+      <div class="hero-text">
+        <h1>Benjamin Cizungu Omanye Walter,<br>software engineer</h1>
+        <p class="lead">Je suis Benjamin Cizungu Omanye Walter, membre de la communauté GDG. Je crée des applications web avec Python, Django, HTML, CSS et JavaScript.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projets">Voir mes projets</a>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+      </div>
+
+      <!-- ====== VOTRE PHOTO ====== -->
+      <div class="photo-wrap">
+        <div class="photo-frame">
+          <img id="photo" src="img/WhatsApp Image 2026-12-20 at 10.30.50.jpeg" alt="Photo de Benjamin Cizungu Omanye Walter">
+          <div class="photo-placeholder" id="photoPlaceholder">
+            <span>Votre photo ici</span>
+            <small>photo.jpg</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section class="section" id="apropos">
+      <h2>À propos</h2>
+      <p class="about">Je m'appelle Benjamin Cizungu Omanye Walter. Je construis des outils utiles pour des problèmes concrets : gestion d'étudiants, caisse pour petits commerçants et automatisation. J'apprends une fonctionnalité à la fois et je livre quelque chose qui marche à chaque étape.</p>
+      <ul class="facts">
+        <li><strong>Adresse</strong> Bukavu, Sud-Kivu, RDC</li>
+        <li><strong>WhatsApp</strong> 0997 425 431</li>
+        <li><strong>Langues</strong> Français, Anglais</li>
+        <li><strong>Disponibilité</strong> Stage et projets freelance</li>
+      </ul>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section class="section" id="competences">
+      <h2>Compétences</h2>
+      <div class="skills">
+        <div class="skill"><div class="skill-top"><span>Python</span><span>75 %</span></div><div class="bar"><i style="--w:75%"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>Django</span><span>65 %</span></div><div class="bar"><i style="--w:65%"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>HTML et CSS</span><span>80 %</span></div><div class="bar"><i style="--w:80%"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>JavaScript</span><span>55 %</span></div><div class="bar"><i style="--w:55%"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>MySQL</span><span>60 %</span></div><div class="bar"><i style="--w:60%"></i></div></div>
+        <div class="skill"><div class="skill-top"><span>Git</span><span>50 %</span></div><div class="bar"><i style="--w:50%"></i></div></div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projets">
+      <h2>Projets</h2>
+      <p class="section-intro">Des applications web conçues pour des besoins réels à Bukavu et en RDC.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="project-head">
+            <h3>Gestion des étudiants</h3>
+            <span class="badge done">En développement</span>
+          </div>
+          <p class="project-desc">Une plateforme pour centraliser les dossiers des étudiants et remplacer les registres papier.</p>
+          <ul class="features">
+            <li>Inscription et fiche de chaque étudiant</li>
+            <li>Recherche et liste filtrable</li>
+            <li>Base de données centralisée et sécurisée</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Django</li><li>MySQL</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Caisse, stock et crédit</h3>
+            <span class="badge done">En développement</span>
+          </div>
+          <p class="project-desc">Un outil simple pour les petits commerçants : suivre les ventes, le stock et les dettes des clients.</p>
+          <ul class="features">
+            <li>Caisse et enregistrement des ventes</li>
+            <li>Suivi du stock et alertes de rupture</li>
+            <li>Carnet de dettes par client</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Django</li></ul>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Identification fiscale des commerçants</h3>
+            <span class="badge plan">En conception</span>
+          </div>
+          <p class="project-desc">Une application pour identifier les commerçants et faciliter la collecte des taxes et impôts.</p>
+          <ul class="features">
+            <li>Enregistrement et identification des commerçants</li>
+            <li>Suivi des taxes dues et payées</li>
+            <li>Rapports pour l'administration</li>
+          </ul>
+          <ul class="chips"><li>Python</li><li>Django</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="wa-card">
+        <div>
+          <p class="wa-label">WhatsApp</p>
+          <p class="wa-num">0997 425 431</p>
+        </div>
+        <a class="btn primary" href="https://wa.me/243997425431" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      </div>
+      <div class="contact">
+        <form id="contactForm" novalidate>
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+          <p class="form-msg" id="formMsg" role="status"></p>
+          <button class="btn primary" type="submit">Envoyer le message</button>
+        </form>
+        <div class="links">
+          <p>Vous pouvez aussi me joindre ici :</p>
+          <address class="address">
+            <strong>Adresse</strong>
+            <!-- Ajoutez ici votre avenue et votre quartier, par exemple : Avenue ..., n° ..., Quartier ... -->
+            Bukavu, Sud-Kivu<br>République démocratique du Congo
+          </address>
+          <a href="mailto:votre@email.com">votre@email.com</a>
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://wa.me/243997425431" target="_blank" rel="noopener">WhatsApp : 0997 425 431</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Benjamin Cizungu Omanye Walter. Tous droits réservés.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
